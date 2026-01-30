@@ -1,0 +1,16 @@
+[
+    {
+        "title": "示例网站",
+        "description": "这是一个示例网站的描述",
+        "url": "https://example.com",
+        "icon": "🌐",
+        "category": "示例分类"
+    },
+    {
+        "title": "GitHub",
+        "description": "全球最大的代码托管平台",
+        "url": "https://github.com",
+        "icon": "💻",
+        "category": "开发工具"
+    }
+]

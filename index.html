@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GoUrl - 精选资源链接导航">
+    <meta name="keywords" content="导航,链接,资源,工具">
+    <meta name="author" content="Your Name">
+    <title>GoUrl - 链接导航</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- 页面头部 -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <h1 class="logo">
+                        <span class="logo-icon">🚀</span>
+                        GoUrl
+                    </h1>
+                    <p class="subtitle">精选资源链接导航</p>
+
+                    <!-- 主题切换按钮 -->
+                    <button class="theme-toggle" @click="toggleTheme" aria-label="切换主题">
+                        <span class="theme-icon">{{ themeIcon }}</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- 搜索栏 -->
+        <section class="search-section">
+            <div class="container">
+                <div class="search-box">
+                    <input
+                        type="text"
+                        v-model="searchQuery"
+                        class="search-input"
+                        placeholder="搜索链接或分类..."
+                        autocomplete="off"
+                    >
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 分类导航 -->
+        <nav class="category-nav">
+            <div class="container">
+                <div class="category-buttons">
+                    <button
+                        v-for="category in categories"
+                        :key="category"
+                        class="category-btn"
+                        :class="{ active: currentCategory === category }"
+                        @click="currentCategory = category"
+                    >
+                        {{ category === 'all' ? '全部' : category }}
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 主要内容区域 -->
+        <main class="main-content">
+            <div class="container">
+                <div v-if="filteredLinks.length > 0" class="links-grid">
+                    <a
+                        v-for="link in filteredLinks"
+                        :key="link.url"
+                        :href="link.url"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="link-card"
+                        :title="'访问 ' + link.title"
+                    >
+                        <div class="link-card-header">
+                            <div class="link-icon">{{ link.icon }}</div>
+                            <h3 class="link-title">{{ link.title }}</h3>
+                        </div>
+                        <p class="link-description">{{ link.description }}</p>
+                        <div class="link-meta">
+                            <span class="link-category">{{ link.category }}</span>
+                            <span class="link-url">{{ getDomain(link.url) }}</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 空状态提示 -->
+                <div v-else class="empty-state">
+                    <div class="empty-icon">🔍</div>
+                    <p>没有找到匹配的链接</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2026 GoUrl. 使用 ❤️ 构建</p>
+                <p class="footer-links">
+                    <a href="https://github.com/yourusername/GoUrl" target="_blank" rel="noopener">GitHub</a>
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- 引入 Vue 3 -->
+    <script src="lib/vue.global.js"></script>
+    <!-- 加载应用 JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>

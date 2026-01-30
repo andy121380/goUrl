@@ -1,0 +1,1340 @@
+{
+  "书签栏": [
+    {
+      "title": "百度",
+      "url": "https://www.baidu.com/",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/小程序": [
+    {
+      "title": "微信小程序API 绘图_w3cschool",
+      "url": "https://www.w3cschool.cn/weixinapp/weixinapp-7cxy1y0e.html",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/vue": [
+    {
+      "title": "Vue.js",
+      "url": "https://cn.vuejs.org/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "安装 | Vue CLI",
+      "url": "https://cli.vuejs.org/zh/guide/installation.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "安装VUE Cli3 框架方法 - ZhangMengJiej - 博客园",
+      "url": "https://www.cnblogs.com/zmj520/p/10762207.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue-cli3入门-快速搭建项目安装记录（一） | 前端吧",
+      "url": "http://www.qianduan8.com/1624.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Vue CLI4 Vue.config.js标准配置(最全注释)_JavaScript_网络编程 - 编程客栈",
+      "url": "http://www.cppcns.com/wangluo/javascript/316702.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "(2条消息) Vue.js CLI4 Vue.config.js标准配置 （最全注释）_Vam的金豆之路-CSDN博客",
+      "url": "https://blog.csdn.net/qq_39045645/article/details/103252533",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue-cli4项目搭建及目录简介 - 程序员大本营",
+      "url": "https://www.pianshen.com/article/39551074607/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Vant - 轻量、可靠的移动端 Vue 组件库",
+      "url": "https://vant-contrib.gitee.io/vant/#/zh-CN/loading",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Ant Design of Vue - Ant Design Vue",
+      "url": "https://www.antdv.com/docs/vue/introduce-cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "(2条消息) npm qs 模块（中文）_Amy的博客-CSDN博客_npm qs",
+      "url": "https://blog.csdn.net/sansan_7957/article/details/82227040",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "(2条消息) vue-cli 3.0中使用postcss-px-to-viewport或postcss-pxtorem实现移动端自动适配_一捆铁树枝的博客-CSDN博客",
+      "url": "https://blog.csdn.net/qq_41725450/article/details/107915288",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue : 对 vue-class-component 的个人理解 - fox_charon - 博客园",
+      "url": "https://www.cnblogs.com/foxcharon/p/10951227.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "TypeScript 入门教程",
+      "url": "https://ts.xcatliu.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Vant - 轻量、可靠的移动端 Vue 组件库",
+      "url": "https://vant-contrib.gitee.io/vant/#/zh-CN/search",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "移动端布局之postcss-px-to-viewport（兼容vant） - 陌上兮月 - 博客园",
+      "url": "https://www.cnblogs.com/zhangnan35/p/12682925.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue使用vant实现tab切换，使用nutui实现上拉加载下拉刷新",
+      "url": "https://baijiahao.baidu.com/s?id=1666288392408654024&wfr=spider&for=pc",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue 上拉刷新组件 - yang_nick - 博客园",
+      "url": "https://www.cnblogs.com/ysla/p/11826826.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Vant - 轻量、可靠的移动端 Vue 组件库",
+      "url": "https://vant-contrib.gitee.io/vant/#/zh-CN/tab",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "(3条消息) vue 路由跳转四种方式 (带参数)_jiandan1127的博客-CSDN博客_vue路由带参数跳转",
+      "url": "https://blog.csdn.net/jiandan1127/article/details/86170336",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Vue 左右翻页，点赞动画 - 铜镜123 - 博客园",
+      "url": "https://www.cnblogs.com/1032473245jing/p/10553142.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "在vue中利用全局路由钩子给url统一添加公共参数的例子_vue.js_脚本之家",
+      "url": "https://www.jb51.net/article/173360.htm",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Js实现长按事件 - 简书",
+      "url": "https://www.jianshu.com/p/884ed3939f0c",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Vue.js 服务器端渲染指南 | Vue SSR 指南",
+      "url": "https://ssr.vuejs.org/zh/#%E4%BB%80%E4%B9%88%E6%98%AF%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AB%AF%E6%B8%B2%E6%9F%93-ssr-%EF%BC%9F",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "es6之扩展运算符 三个点（...）_astonishqft的博客-CSDN博客_扩展运算符",
+      "url": "https://blog.csdn.net/astonishqft/article/details/82899965",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue项目使用.env文件配置全局环境变量_大头之家-CSDN博客",
+      "url": "https://blog.csdn.net/w405722907/article/details/94720868",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "let - JavaScript | MDN",
+      "url": "https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Statements/let",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "SassMeister | The Sass Playground!",
+      "url": "https://www.sassmeister.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "对比其他框架 — Vue.js",
+      "url": "https://v2.cn.vuejs.org/v2/guide/comparison.html#%E6%8C%87%E4%BB%A4%E4%B8%8E%E7%BB%84%E4%BB%B6",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/peers": [
+    {
+      "title": "开放平台 - 大淘客联盟",
+      "url": "http://www.dataoke.com/pmc/api-test-view.html?id=5&apply_id=1121",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "选单网-淘宝客联盟_选品大淘客推广平台",
+      "url": "http://www.xuandan.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "好单侠首页 - 好单侠官方网站（haodanxia.com）淘客找好单就上好单侠选品 侠客联盟旗下商品库",
+      "url": "https://www.haodanxia.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "CMS中心 - 选单网",
+      "url": "http://cms.xuandan.com/#/cms-website/config",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "多兔数据魔盘-更懂淘客的搜索引擎（duotu.pro）",
+      "url": "https://duotu.pro/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "快捷指令商店",
+      "url": "http://tb.jiejing.fun/index.php?r=index/wap",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "云中客 | 工具箱/选品库",
+      "url": "https://ku.iyunzk.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "check-change",
+      "url": "https://element.eleme.cn/#/zh-CN/component/tree",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/learn": [
+    {
+      "title": "xmind思维导图教程",
+      "url": "https://blog.csdn.net/huaxiawudi/article/details/81354378",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "十分钟学会使用思维导图xmind - 简书",
+      "url": "https://www.jianshu.com/p/e707620eb000",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "注册 — iKuuu VPN",
+      "url": "https://ikuuu.co/auth/register",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "一文搞定前端包管理工具 - 掘金",
+      "url": "https://juejin.cn/post/6844904087574560781/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "web-dev-env: 快速部署前端web开发环境 - Gitee.com",
+      "url": "https://gitee.com/qinzhongting/web-dev-env/tree/master",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "发表帖子 - 户外网站,户外网址 - 8264户外",
+      "url": "https://bbs.8264.com/forum-post-action-newthread-fid-52.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "JavaScript 基础 - 学习 Web 开发 | MDN",
+      "url": "https://developer.mozilla.org/zh-CN/docs/Learn/Getting_started_with_the_web/JavaScript_basics",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "JavaScript",
+      "url": "https://www.w3cschool.cn/jsref/jsref-obj-date.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "阮一峰 - ES6 教程",
+      "url": "https://wangdoc.com/es6/intro",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "现代 JavaScript 教程",
+      "url": "https://zh.javascript.info/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "ChatGPT",
+      "url": "https://chat.forchange.cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "🕴ChatGPT镜像网站，免翻墙就可以使用～",
+      "url": "https://www.91biu.work/archives/chatgpt-jing-xiang-wang-zhan-mian-fan-qiang-jiu-ke-yi-shi-yong-",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "两元店",
+      "url": "https://liangyuandian.club/#/invite",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Introducing ChatGPT",
+      "url": "https://openai.com/blog/chatgpt",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "chat.openai.com",
+      "url": "https://chat.openai.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "BAI Chat",
+      "url": "https://chatbot.theb.ai/#/chat/1002",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "力扣（LeetCode）官网 - 全球极客挚爱的技术成长平台",
+      "url": "https://leetcode.cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "讯飞星火认知大模型-AI大语言模型-星火大模型-科大讯飞",
+      "url": "https://xinghuo.xfyun.cn/desk",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "基本用例 | Axios中文文档 | Axios中文网",
+      "url": "https://www.axios-http.cn/docs/example",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "AIchatOS",
+      "url": "https://chat18.aichatos.xyz/#/chat/1706520264891",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "天工AI-搜索、对话、写作、文档分析、画画、做PPT的全能AI助手",
+      "url": "https://www.tiangong.cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "DeepSeek - 探索未至之境",
+      "url": "https://chat.deepseek.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "淘股吧_专业投资A股股票炒股论坛交流分享社区",
+      "url": "https://www.tgb.cn/newIndex/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Google Gemini",
+      "url": "https://gemini.google.com/app",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/web": [
+    {
+      "title": "JShaman - 专业的JS保护服务提供商 - JS代码混淆加密",
+      "url": "http://www.jshaman.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Javascript在线解压缩 - 在线工具",
+      "url": "https://tool.lu/js/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "JS加密，JS混淆，JS混淆加密，JS不可逆加密，JS加密压缩",
+      "url": "https://www.sojson.com/jsobfuscator.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "TypeScript中文网 · TypeScript——JavaScript的超集",
+      "url": "https://www.tslang.cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://github.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Staticfile CDN",
+      "url": "http://www.staticfile.org/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "BootCDN - Bootstrap 中文网开源项目免费 CDN 加速服务",
+      "url": "https://www.bootcdn.cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "字节跳动静态资源公共库",
+      "url": "http://cdn.bytedance.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "html转js在线工具 | 菜鸟工具",
+      "url": "https://c.runoob.com/front-end/846",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Bigjpg - AI人工智能图片无损放大 - 使用人工智能深度卷积神经网络(CNN)无损放大图片",
+      "url": "https://bigjpg.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "AOS – 另外一个独特的页面滚动动画库（CSS3） - HTML5教程 - 炫意HTML5",
+      "url": "https://www.xyhtml5.com/3322.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "AOS.js页面滚动动画库CSS3演示效果",
+      "url": "https://www.xyhtml5.com/examples/aos/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue3.0中使用postcss-pxtorem - 简书",
+      "url": "https://www.jianshu.com/p/8350b611e5bb",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "JS数组reduce()方法详解及高级技巧 - 简书",
+      "url": "https://www.jianshu.com/p/e375ba1cfc47",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Babel 中文网 · Babel - 下一代 JavaScript 语法的编译器",
+      "url": "https://www.babeljs.cn/repl#?browsers=&build=&builtIns=false&corejs=3.6&spec=false&loose=false&code_lz=Q&debug=false&forceAllTransforms=false&shippedProposals=false&circleciRepo=&evaluate=false&fileSize=false&timeTravel=false&sourceType=module&lineWrap=true&presets=es2015%2Creact%2Cstage-2&prettier=false&targets=&version=7.16.6&externalPlugins=&assumptions=%7B%7D",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "es6在线转es5",
+      "url": "https://es6console.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "TweenMax中文网（GreenSock动画平台,GSAP）",
+      "url": "https://www.tweenmax.com.cn/index.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "GitHub - JackGit/table2excel.js: Export html table to excel file in browser",
+      "url": "https://github.com/JackGit/table2excel.js",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "在线环境",
+      "url": "https://stackblitz.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "标注-新内页 简洁-好单库首页 - 蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/detailDetach?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=410fd661-04ff-4a9b-b89d-7e54553e1a34&project_id=410fd661-04ff-4a9b-b89d-7e54553e1a34&image_id=f0485037-b1df-4933-8181-7f8cc3c21f16&fromEditor=true",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "吾爱破解 - LCG - LSG|安卓破解|病毒分析|www.52pojie.cn",
+      "url": "https://www.52pojie.cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "百度识图搜索结果",
+      "url": "https://graph.baidu.com/pcpage/index?tpl_from=pc",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "正则表达式 – 语法 | 菜鸟教程",
+      "url": "https://www.runoob.com/regexp/regexp-syntax.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Electron | 使用 JavaScript，HTML 和 CSS 构建跨平台的桌面应用程序。",
+      "url": "https://www.electronjs.org/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Sass/Less在线转换工具 CSS转Sass Sass转换器 | Sass中文网",
+      "url": "https://www.sass.hk/css2sass/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "压缩TinyPNG",
+      "url": "https://tinypng.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "@zstings/utils | @zstings/utils",
+      "url": "https://zstings.github.io/utils/isString.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "翻译",
+      "url": "https://fanyi.baidu.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "CssToUnocss",
+      "url": "https://to-unocss.netlify.app/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "高佣选品库",
+      "url": "http://publish.hdk.com/selection?product_id=3771578877034496400",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/好单库": [
+    {
+      "title": "好单库前台--本地",
+      "url": "http://www.hdk.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "好单库前台--测试",
+      "url": "http://www.shalangzhen.cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "好单库前台--灰度",
+      "url": "http://www2.haodanku.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "好单库前台----正式",
+      "url": "https://www.haodanku.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "好单库后台--本地",
+      "url": "http://publish.hdk.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "好单库后台--测试",
+      "url": "http://publish.shalangzhen.cn/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "好单库审单后台--正式",
+      "url": "http://hdk6688.haodanku.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "腾讯文档",
+      "url": "https://docs.qq.com/desktop?_t=1598319371741",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Iconfont-阿里巴巴矢量图标库",
+      "url": "https://www.iconfont.cn/manage/index?spm=a313x.7781069.1998910419.db775f1f3&manage_type=myprojects&projectId=1959903",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "蓝湖",
+      "url": "https://lanhuapp.com/web/#/item",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "DOClever 移动时代首选接口管理平台！",
+      "url": "http://doclever.efengqing.com/html/web/controller/login/login.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "控制台-DOClever 移动时代首选接口管理平台！",
+      "url": "http://106.53.141.111:10000/html/web/controller/console/console.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "快战站点列表",
+      "url": "https://www.kuaizhan.com/v3/site/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "TAPD",
+      "url": "https://www.tapd.cn/cloud_logins/login?site=TAPD&ref=http%3A%2F%2Fwww.tapd.cn%2F40168593%2Fbugtrace%2Fbugreports%2Fmy_view%3Fconf_id%3D1140168593001000972%26query_token%3D20200601e6f2b0b81e5fb3a527d8fcab596c3555",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "绩效考核系统",
+      "url": "http://jixiao.efengqing.com/login?redirect=%2Finterview%2Fview",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "GitLab",
+      "url": "http://gitlab.efengqing.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "coding",
+      "url": "https://fdapps.coding.net/p/haodanku/repos",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "工作台 [Jenkins]",
+      "url": "http://jenkins.efengqing.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "任务列表",
+      "url": "https://devops.aliyun.com/projex/project/75ca534e7075806f1f084fa145/task#viewIdentifier=1945bcda00c0cf935ebdd8a5",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "参考替换js的cdn",
+      "url": "https://cdnjs.com/libraries/vant/3.2.4",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "云效 Codeup · 组织级代码管理平台",
+      "url": "https://codeup.aliyun.com/",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/临时文件": [
+    {
+      "title": "前端学到什么水平就可以去找工作呢？ - 知乎",
+      "url": "https://www.zhihu.com/question/267007928/answer/321924596",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "怎样提高学习的能力",
+      "url": "https://baijiahao.baidu.com/s?id=1679630142704618187&wfr=spider&for=pc",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "【有效学习】如何记笔记？五种超棒笔记方法，一个比一个高效！ - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/430818542",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "【大咖说】一文解决手机刷机",
+      "url": "https://web.vip.miui.com/page/info/mio/mio/detail?postId=35066013&fromPathname=mioCollect&app_version=dev.230220&ref=share&channel=WeChat",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "小米 10 至尊纪念版 (cas) 国行版 Fastboot 线刷包 & Recovery 卡刷包 ROM | XiaomiROM.com",
+      "url": "https://xiaomirom.com/rom/mi-10-ultra-cas-china-fastboot-recovery-rom/#%E4%B8%8B%E8%BD%BD-%E5%B0%8F%E7%B1%B3-10-%E8%87%B3%E5%B0%8A%E7%BA%AA%E5%BF%B5%E7%89%88-%E7%A8%B3%E5%AE%9A%E7%89%88-fastboot-%E7%BA%BF%E5%88%B7%E5%8C%85",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "report_percent",
+      "url": "http://172.25.0.1:5173/jiafen/landing-page",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Settings",
+      "url": "chrome-extension://jlgkpaicikihijadgifklkbpdajbkhjo/options.html?install=true#/mouse-gestures",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/函数工具库": [
+    {
+      "title": "介绍 | VuePress 中文文档",
+      "url": "http://www.fenovice.com/doc/vuepress-next/guide/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "打包为.exe工具",
+      "url": "https://tauri.app/zh-cn/v1/guides/getting-started/prerequisites",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/视频号上传": [
+    {
+      "title": "测试服 - 视频号上传",
+      "url": "http://video.cbdll.net/card",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Tabbar 标签栏 - Vant 4",
+      "url": "https://vant-contrib.gitee.io/vant/#/zh-CN/tabbar",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "嘟嘟视频号助手",
+      "url": "https://v.mddlive.cn/login",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "2024日常运营活动-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=e8b85599-6cc5-440b-8072-7a59e3724fd2&versionId=b454e4d6-6125-451a-92f9-62eacc29a519&docId=fc47a91f-0e04-4885-b52a-33bda2c097af&docType=axure&pageId=f252abe193ec457c877bde4a21d346c3&image_id=fc47a91f-0e04-4885-b52a-33bda2c097af&parentId=324cff84-22fc-4b69-8cbd-23569d215b5e",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/抖音-加粉上报系统": [
+    {
+      "title": "为什么选 Vite | Vite",
+      "url": "https://www.vitejs.net/guide/why.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "开发原型",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=7e3e9582-37ad-414e-8bf3-7a7735d6e615&versionId=6abf7312-9fc6-46b4-b71e-2bd6c1c35114&docId=a5721228-416c-4edf-a157-35087edf3771&docType=axure&pageId=1d96eac92c604bdc90290de1bb9c4bae&image_id=a5721228-416c-4edf-a157-35087edf3771",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "CID上报系统-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=87e9b5ef-8ecb-4113-bbd7-e9f8b05f992c&versionId=dcdd8b01-9fa4-4081-9758-c50c96067cf7&docId=8a6790af-e7e7-442a-a2f9-f4ff3fee1d46&docType=axure&pageId=5970b7320a0e4da8949dd2e8cbe7999d&image_id=8a6790af-e7e7-442a-a2f9-f4ff3fee1d46&parentId=3ad3e2bc-7b29-4707-9e81-ad930723b4d6",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "原始数据类型 · TypeScript 入门教程",
+      "url": "https://ts.xcatliu.com/basics/primitive-data-types.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Element Plus - 国内版本",
+      "url": "https://element-plus.gitee.io/zh-CN/component/button.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Element Plus - 本地",
+      "url": "http://192.168.0.228:8080/zh-CN/component/datetime-picker.html#%E6%97%A5%E6%9C%9F%E5%92%8C%E6%97%B6%E9%97%B4%E8%8C%83%E5%9B%B4",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "@zstings/utils | @zstings/utils",
+      "url": "https://zstings.github.io/utils/start.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "蜂客营销通-正式",
+      "url": "https://user.fkyxt.fqurl.cn/#/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "蜂客营销通-正式",
+      "url": "https://jf.fkyxt.com/jiafen",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "加粉上报-测试服务",
+      "url": "http://fengke.cbdll.net/#/",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/变现": [
+    {
+      "title": "好单库SDK项目开发文档 · 语雀",
+      "url": "https://fudai.yuque.com/ynz5ti/gk38rr/mwqr23",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "好单库项目进度",
+      "url": "https://docs.qq.com/sheet/DTmtWZnFxdmdhYm9C?tab=tetjks",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "前端MD5加密------js-md5_xuan的博客-CSDN博客",
+      "url": "https://blog.csdn.net/qq_40542728/article/details/95205530",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Cookie的使用（js-cookie插件） - 极客小乌龟 - 博客园",
+      "url": "https://www.cnblogs.com/gopark/p/13743364.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "测试-用户推广",
+      "url": "http://bianxian.cbdll.net/agent/popularize",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue-cli4.0项目浏览器缓存，wepack打包js,css添加时间戳_小许的博客-CSDN博客",
+      "url": "https://blog.csdn.net/qq_40028729/article/details/109580981",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "登录-好单库变现代理中心",
+      "url": "https://bianxian.haodanku.com/agent/login",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "【只要10分钟 快速掌握文字识别】",
+      "url": "https://ai.baidu.com/forum/topic/show/867951",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/多多超人h5": [
+    {
+      "title": "测试服h5",
+      "url": "http://h5.duoduocr.cbdll.net/pdd/order",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "测试服接口",
+      "url": "http://api.duoduocr.cbdll.net/api/wechat/getToken?user_id=4",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "正式h5免单活动",
+      "url": "https://h5.mall.duoduocr.com/index",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/战天下小程序": [
+    {
+      "title": "uni-app官网",
+      "url": "https://zh.uniapp.dcloud.io/quickstart-cli.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "TDesign",
+      "url": "https://tdesign.tencent.com/miniprogram/components/calendar",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "快速上手 - Vant Weapp",
+      "url": "https://vant-contrib.gitee.io/vant-weapp/#/quickstart",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "欢迎使用代码仓库 - 战天下小程序 - 蜂擎科技",
+      "url": "https://fdapps.coding.net/p/zhantianxiaxiaochengxu/repos/landing",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "战助-小程序 - 战助-小程序 | Moonvy · 月维",
+      "url": "https://moonvy.com/project/5981dcc8-e0d8-4f37-95d0-d1bbdb8a8322/41dd97ed-8209-4be4-bc80-d91312130279/ab5b3126-31b3-4a6b-8a79-dc437a0c1fb9",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "战助_小程序-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=2256eb98-5b4c-4387-ad58-b359321ab0c6&versionId=0a3879d5-8d18-461b-9c34-f954da55f3b1&docId=e30b9189-90c2-4737-9ca4-865fe94aa5f9&docType=axure&pageId=69e0e22ba94840708281be0130ba1f7e&image_id=e30b9189-90c2-4737-9ca4-865fe94aa5f9",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "战天下管理后台",
+      "url": "https://admin.zhanzhu.cbdll.net/#/product/index",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/飘雪任务系统": [
+    {
+      "title": "飘雪任务系统",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=c3893f62-9178-495f-be98-fbea09c3e2e6&versionId=6e2972bd-dcea-4b95-b3f5-c00c4bf4aaf5&docId=30d146eb-4d40-49e4-a81d-2ef01eae1d18&docType=axure&pageId=ddfae548487f464096e576d4cba7efaf&image_id=30d146eb-4d40-49e4-a81d-2ef01eae1d18&parentId=b8475cb302c84865a00e996dc590a821",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "代码仓库列表 - 飘雪代拍 - 蜂擎科技",
+      "url": "https://fdapps.coding.net/p/piaoxuedaipai/repos",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "飘雪任务系统-测试服",
+      "url": "http://piaoxue.cbdll.net/my",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "登录-正式",
+      "url": "https://dp.fzpxwl.com/login",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "飘雪任务系统-管理后台",
+      "url": "http://manage.piaoxue.cbdll.net/#/login?redirect=task:list",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/抖音选品库": [
+    {
+      "title": "测试-抖客选品库",
+      "url": "http://dytz.cbdll.net/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "正式-抖客选品库",
+      "url": "https://douke.haodanku.com/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Arco Design Vue",
+      "url": "https://arco.design/vue/component/table",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "提交记录 - haodanku - 好单库 - 蜂擎科技",
+      "url": "https://fdapps.coding.net/p/haodanku/d/haodanku/git/commit/fecff26b588969c275e843566a34ceecac1a21a4",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/m2s报单": [
+    {
+      "title": "蜂客CPM系统-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=bfba74a0-a586-4fbd-a4a1-6d7bf623eeb0&versionId=dc86f431-c624-461a-9ab4-937c221c02c7&docId=97cacba1-b6ab-4666-822b-f9a61c8f02e2&docType=axure&pageId=2539a22ce80f43d1a6caba5daed14782&image_id=97cacba1-b6ab-4666-822b-f9a61c8f02e2",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "CPS选品-本地",
+      "url": "http://publish.hdk.com/cps_product",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "测试服-获取token",
+      "url": "http://api.subsidy.cbdll.net/Wechat/getToken?user_id=1",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "正式服-获取token",
+      "url": "https://api.subsidy.fudai.life/Wechat/getToken?user_id=2",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "测试服-订单查询",
+      "url": "http://aaa.subsidy.cbdll.net/#/inquiry",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "正式-订单查询",
+      "url": "https://8mnrh.subsidy.fudai.life/#/inquiry",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/饿了么评价有礼": [
+    {
+      "title": "开放平台-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=4185f21b-38c4-4f12-932b-7839895512fa&image_id=9861632c-4963-47aa-9ad1-57afb2e233f1&versionId=1bcc54e4-7b53-4721-b402-aa514d3ecf5a&docType=axure&docId=9861632c-4963-47aa-9ad1-57afb2e233f1&pageId=0af8c273ad204309b8e7840bcde70b89&parentId=0a2aaf93-f9a0-4beb-b0d5-510896fd6e65",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "外卖大管家-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/stage?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=e1347411-729f-4a03-a41a-f44cfad0051c",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "代码浏览 - web_ele_appraise - 饿了么 - 蜂擎科技",
+      "url": "https://fdapps.coding.net/p/eleme/d/web_ele_appraise/git",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/拉群助手": [
+    {
+      "title": "拉群助手-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=9cc8042a-9b69-451a-86c9-32a705b53d0d&versionId=79abde05-6990-4379-935d-c929b04b11b4&docId=e472be7b-bd44-4a94-93f2-d49009ba143e&docType=axure&pageId=4aae46c5833c4c0c93a723f71e629d64&image_id=e472be7b-bd44-4a94-93f2-d49009ba143e&parentId=6a12437a-1aa2-4283-89ee-6a60e86d0154",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/CMS商城": [
+    {
+      "title": "广告位管理-好单库CMS管理后台",
+      "url": "http://hdkcmsadmin.haodanku.com/Content/Advert",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "首页 - 好单库CMS用户管理中心",
+      "url": "https://user.cms.haodanku.com/home",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "首页 - 好单库CMS用户管理中心",
+      "url": "https://portal.cbdll.net/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "福利购",
+      "url": "https://web.cms.haodanku.com/?cid=cb#/index/home",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/好单库小程序-订单查询": [
+    {
+      "title": "小程序-V1.5.8（抖音）&V1.5.9-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=047cc8cd-e5db-42c6-bcb3-5bddee3f2cdc&versionId=5b7cb649-7573-45da-becb-ef19e98578cc&docId=497fc3f5-baf8-45e6-992e-36a0debea8f8&docType=axure&pageId=8aafa898778a4efc87b06b55048a486d&image_id=497fc3f5-baf8-45e6-992e-36a0debea8f8&parentId=e3560cd2-50fe-4bd6-9b62-ab9b0bb57608",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "h5-订单查询",
+      "url": "http://h5.weapp.haodanku.com/?key=oTP5u4#/",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/蜂擎项目/电商工作系统": [
+    {
+      "title": "电商工作系统",
+      "url": "http://172.16.156.128:5173/product",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "代理报单系统-蓝湖",
+      "url": "https://lanhuapp.com/web/#/item/project/product?tid=e95e55c6-908c-4571-b50a-6a01d3612eb4&pid=1a4fbc64-ec1a-407d-a2a2-4a996499e867&versionId=f9d464f4-0bd6-48ee-98ca-7f96462d305b&docId=b26489e7-eb88-4c05-8963-5935c3815848&docType=axure&pageId=6e63c42394104928a43a9a6578b5f616&image_id=b26489e7-eb88-4c05-8963-5935c3815848&parentId=cd6eb0c2-1258-471a-aebb-5ec38f41ae96",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "codeup代码组",
+      "url": "https://codeup.aliyun.com/fengqing/independent/m2s_baodan",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "正式服-电商工作系统",
+      "url": "http://agent.product.1pha.cn/userManagement",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "测试服-电商工作系统",
+      "url": "https://manage.bd.dev.shizipt.vip/product",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/前端文档/前端开发规范": [
+    {
+      "title": "11",
+      "url": "https://www.yuque.com/wpz2x1/ckgv9v/xet8nc",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "开发规范 · 语雀",
+      "url": "https://fudai.yuque.com/docs/share/bcfb8387-91dd-4988-ac71-1313b711367a#tEa5Q",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "工作台 · 语雀",
+      "url": "https://www.yuque.com/dashboard",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "阿里前端开发规范-转载 - suwanbin - 博客园",
+      "url": "https://www.cnblogs.com/suwanbin/p/13200530.html#%E5%A3%B0%E6%98%8E",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "MaHua 在线markdown编辑器",
+      "url": "http://mahua.jser.me/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Markdown 区块 | 菜鸟教程",
+      "url": "https://www.runoob.com/markdown/md-block.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Markdown 教程 | 菜鸟教程",
+      "url": "https://www.runoob.com/markdown/md-tutorial.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "前端开发规范 · 语雀",
+      "url": "https://www.yuque.com/docs/share/51927fa1-fce0-4336-81df-e9ddf6ccd636?#pp7fJ",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "postMessage+window.name实现跨域iframe高度自适应兼容版-前端开发博客",
+      "url": "http://caibaojian.com/postmessage-windowname.html",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/前端文档/vue3": [
+    {
+      "title": "vue3.js - ",
+      "url": "https://cn.vuejs.org/guide/introduction.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue3全家桶技术栈基础(一)_vue3 技术栈_追逐梦想之路_随笔的博客-CSDN博客",
+      "url": "https://blog.csdn.net/qq_44472790/article/details/129123171",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "开始 | Vite 官方中文文档",
+      "url": "https://cn.vitejs.dev/guide/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "【Node.js】如何在Node.js中进行文件操作：读取、写入、修改和删除文件_nodejs修改文件内容_田辛 | 田豆芽的博客-CSDN博客",
+      "url": "https://blog.csdn.net/u013589130/article/details/129604784",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "应用实例 API | Vue.js",
+      "url": "https://cn.vuejs.org/api/application.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "入门 | Vue Router",
+      "url": "https://router.vuejs.org/zh/guide/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "Cell 单元格 - Vant Weapp",
+      "url": "https://vant.pro/vant-weapp/#/cell#api",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/前端文档/evolai的ai使用": [
+    {
+      "title": "Evol - AI浏览器 | Claude Code/Codex/Gemini 国内代理",
+      "url": "https://www.evolai.cn/?inviteCode=MY3VVWPQ#/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "产品简介 | Evol",
+      "url": "https://www.evolai.cn/docs/guide/introduction.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "在 VS Code 中使用 Claude 代码——Claude 代码文档 --- Use Claude Code in VS Code - Claude Code Docs",
+      "url": "https://code.claude.com/docs/en/features-overview",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/前端文档": [
+    {
+      "title": "谷歌插件开发文档",
+      "url": "https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world?hl=zh-cn",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "ES5 - 入门教程（阮一峰）",
+      "url": "http://javascript.ruanyifeng.com/introduction/intro.html#",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "ES6 - 入门教程（阮一峰）",
+      "url": "https://es6.ruanyifeng.com/#README",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "小程序开发文档",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/framework/",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "css的class库-tailwindcss",
+      "url": "https://tailwindcss.com/",
+      "description": "",
+      "icon": "🔗"
+    }
+  ],
+  "书签栏/UI界面": [
+    {
+      "title": "小程序 - Vant Weapp",
+      "url": "https://vant.pro/vant-weapp/#/home",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue3 - Vant 4 - 轻量、可定制的移动端组件库",
+      "url": "https://vant-ui.github.io/vant/#/zh-CN",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": " vue2-Element UI",
+      "url": "https://element.eleme.cn/#/zh-CN/component/installation",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue3-Element Plus 外网版",
+      "url": "https://element-plus.org/zh-CN/component/button.html",
+      "description": "",
+      "icon": "🔗"
+    },
+    {
+      "title": "vue3-Arco Design Vue（字节跳动）",
+      "url": "https://arco.design/vue/docs/start",
+      "description": "",
+      "icon": "🔗"
+    }
+  ]
+}
