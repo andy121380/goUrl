@@ -15,7 +15,7 @@
 
 ## 🎯 在线演示
 
-访问: [https://yourusername.github.io/GoUrl/](https://yourusername.github.io/GoUrl/)
+访问: [https://andy121380.github.io/goUrl/](https://andy121380.github.io/goUrl/)
 
 ## 📦 技术栈
 
@@ -31,7 +31,7 @@
 1. 克隆仓库到本地
 
 ```bash
-git clone https://github.com/yourusername/GoUrl.git
+git clone https://github.com/andy121380/goUrl.git
 cd GoUrl
 ```
 
@@ -137,7 +137,7 @@ git add .
 git commit -m "Initial commit: GoUrl navigation site"
 
 # 添加远程仓库 (替换为你的仓库地址)
-git remote add origin https://github.com/yourusername/GoUrl.git
+git remote add origin https://github.com/andy121380/goUrl.git
 
 # 推送到 GitHub
 git branch -M main
@@ -146,7 +146,7 @@ git push -u origin main
 
 然后在 GitHub 仓库设置中启用 GitHub Pages (选择 main 分支)。
 
-部署完成后,访问 `https://yourusername.github.io/GoUrl/`
+部署完成后,访问 `https://andy121380.github.io/goUrl/`
 
 ## 📂 项目结构
 
@@ -215,7 +215,7 @@ GoUrl/
 
 如有问题或建议,欢迎通过以下方式联系:
 
-- GitHub Issues: [https://github.com/yourusername/GoUrl/issues](https://github.com/yourusername/GoUrl/issues)
+- GitHub Issues: [https://github.com/andy121380/goUrl/issues](https://github.com/andy121380/goUrl/issues)
 - Email: your.email@example.com
 
 ---

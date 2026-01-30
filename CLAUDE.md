@@ -125,7 +125,7 @@ GoUrl/
 
 1. 推送代码到 GitHub
 2. 在仓库设置中启用 GitHub Pages (选择 main 分支)
-3. 访问 `https://username.github.io/GoUrl/`
+3. 访问 `https://andy121380.github.io/goUrl/`
 
 更新网站:
 ```bash

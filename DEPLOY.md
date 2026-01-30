@@ -25,7 +25,7 @@ git add .
 git commit -m "Initial commit: GoUrl navigation site"
 
 # 添加远程仓库 (替换 YOUR_USERNAME 为你的 GitHub 用户名)
-git remote add origin https://github.com/YOUR_USERNAME/GoUrl.git
+git remote add origin https://github.com/andy121380/goUrl.git
 
 # 推送到 GitHub
 git branch -M main
@@ -45,14 +45,14 @@ git push -u origin main
 
 完成后，你会看到类似这样的消息:
 ```
-✅ Your site is live at https://YOUR_USERNAME.github.io/GoUrl/
+✅ Your site is live at https://andy121380.github.io/goUrl/
 ```
 
 ### 4. 访问你的网站
 
 打开浏览器访问:
 ```
-https://YOUR_USERNAME.github.io/GoUrl/
+https://andy121380.github.io/goUrl/
 ```
 
 ## 📝 后续更新
@@ -98,7 +98,7 @@ const CATEGORY_ORDER = ['前端框架', 'UI 组件库', '你的新分类'];
 ### 修改网站信息
 
 编辑 `README.md` 中的以下内容:
-- 替换所有 `yourusername` 为你的 GitHub 用户名
+- 替换所有 `andy121380` 为你的 GitHub 用户名
 - 替换 `your.email@example.com` 为你的邮箱
 
 编辑 `LICENSE` 文件:
